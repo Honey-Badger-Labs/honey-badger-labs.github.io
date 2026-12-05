@@ -12,7 +12,8 @@ The live cards include the show archive, Journey Through Tomorrow, The
 Unfolding, four STEM atlases (Astronomy Through the Ages, The Elements,
 Philosophy Through the Ages, and Human Body), MelodyFlow, Refrain, and
 two visual pieces. Quantum Verse and Higher Dimensions are not listed
-here yet.
+here yet. Life Guru (sustainability, in planning) is on the bench
+with no live link.
 
 Nothing here holds secrets or credentials; every live link points at an
 already-public project site.
