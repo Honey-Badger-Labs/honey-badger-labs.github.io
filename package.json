@@ -1,0 +1,15 @@
+{
+  "name": "honey-badger-labs.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tomorrow Gazette's Infinite Frontier: the public home page and the Atlas of Everything.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "gather": "node tools/gather.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

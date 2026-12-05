@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "about": "The Atlas of Everything: the map on the home page of Tomorrow Gazette's Infinite Frontier. Territories and journeys are written here; each journey's stops are gathered from its own repository into data/stops.json by tools/gather.mjs. A crossing joins a stop in one journey to a stop in another, and only repeats what those stops already say (docs/evidence-standard.md).",
+  "labels": [
+    { "id": "observed", "name": "Observed", "means": "Seen or measured directly, by instruments or experiments." },
+    { "id": "model", "name": "Model-dependent", "means": "Follows from observations through a well-tested theory or model, with its assumptions." },
+    { "id": "math", "name": "Mathematics", "means": "True as mathematics, with no claim about our world." },
+    { "id": "record", "name": "Historical record", "means": "Documented in historical sources: who did what, when." },
+    { "id": "spec", "name": "Speculative", "means": "A serious idea that experiments have not confirmed." },
+    { "id": "philosophy", "name": "Philosophical", "means": "An argument or interpretation that evidence cannot settle, at least not yet." },
+    { "id": "tradition", "name": "Belief and tradition", "means": "A documented religious, spiritual or cultural view, reported and not endorsed." },
+    { "id": "art", "name": "Artistic", "means": "A metaphor, a picture to think with, or an invented bridge." }
+  ],
+  "territories": [
+    { "id": "cosmos", "name": "Cosmos", "question": "Where did everything come from?" },
+    { "id": "reality", "name": "Reality", "question": "What is reality made of?" },
+    { "id": "life", "name": "Life", "question": "How does matter become alive?" },
+    { "id": "mind", "name": "Mind", "question": "What does it mean to experience existence?" },
+    { "id": "creation", "name": "Creation", "question": "What can intelligence build?" },
+    { "id": "beyond", "name": "Beyond", "question": "What comes next?" }
+  ],
+  "journeys": [
+    {
+      "id": "unfolding", "repo": "the-unfolding", "title": "The Unfolding", "short": "Unfolding", "territory": "cosmos",
+      "url": "https://honey-badger-labs.github.io/the-unfolding/", "status": "live",
+      "labelMap": { "observed": "observed", "model": "model", "art": "art" }
+    },
+    {
+      "id": "astronomy", "repo": "astronomy", "title": "Astronomy Through the Ages", "short": "Astronomy", "territory": "cosmos",
+      "url": "https://honey-badger-labs.github.io/astronomy/", "status": "live",
+      "labelMap": { "observed": "observed", "measured": "observed", "model": "model", "myth": "tradition" }
+    },
+    {
+      "id": "quantum", "repo": "quantum-verse", "title": "Quantum Verse", "short": "Quantum", "territory": "reality",
+      "url": "https://honey-badger-labs.github.io/quantum-verse/", "status": "checking",
+      "labelMap": { "observed": "observed", "model": "model", "art": "art" }
+    },
+    {
+      "id": "dimensions", "repo": "higher-dimensions", "title": "Higher Dimensions", "short": "Dimensions", "territory": "reality",
+      "url": "https://honey-badger-labs.github.io/higher-dimensions/", "status": "checking",
+      "labelMap": { "observed": "observed", "math": "math", "spec": "spec", "art": "art" }
+    },
+    {
+      "id": "mandelbrot", "repo": "psychedelic-mandelbrot", "title": "Psychedelic Mandelbrot", "short": "Mandelbrot", "territory": "reality",
+      "url": "https://honey-badger-labs.github.io/psychedelic-mandelbrot/", "status": "live",
+      "labelMap": { "math": "math" }
+    },
+    {
+      "id": "elements", "repo": "chemistry", "title": "The Elements", "short": "Elements", "territory": "life",
+      "url": "https://honey-badger-labs.github.io/chemistry/", "status": "live",
+      "pick": ["H", "He", "C", "N", "O", "Fe", "Au"],
+      "labelMap": {}
+    },
+    {
+      "id": "body", "repo": "biology", "title": "Human Body", "short": "Body", "territory": "life",
+      "url": "https://honey-badger-labs.github.io/biology/", "status": "live",
+      "labelMap": {}
+    },
+    {
+      "id": "philosophy", "repo": "philosophy", "title": "Philosophy Through the Ages", "short": "Philosophy", "territory": "mind",
+      "url": "https://honey-badger-labs.github.io/philosophy/", "status": "live",
+      "labelMap": {}
+    },
+    {
+      "id": "tomorrow", "repo": "tomorrow-gazette-archive", "title": "Journey Through Tomorrow", "short": "Tomorrow", "territory": "beyond",
+      "url": "https://honey-badger-labs.github.io/tomorrow-gazette-archive/journey/", "status": "live",
+      "gazette": true,
+      "labelMap": {},
+      "stops": [
+        { "id": "journey", "title": "Every checked prediction, in order", "label": null, "hash": "" }
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "from": "unfolding:primordial-energy", "to": "astronomy:cmb", "label": "observed",
+      "text": "At 380,000 years the young universe turns transparent. That first light, stretched into microwaves, turned up in 1964 as a faint hiss from every direction in a Bell Labs antenna.",
+      "support": ["unfolding:primordial-energy", "astronomy:cmb"]
+    },
+    {
+      "from": "unfolding:primordial-energy", "to": "elements:h", "label": "model",
+      "text": "Hydrogen was made in the first minutes, before any star. Three quarters of all ordinary matter by mass is still hydrogen.",
+      "support": ["elements:h"]
+    },
+    {
+      "from": "unfolding:supermassive-black-hole", "to": "astronomy:blackhole", "label": "observed",
+      "text": "A ring of light round a black hole's shadow. In 2019 the Event Horizon Telescope showed one for real, in the galaxy M87.",
+      "support": ["unfolding:supermassive-black-hole", "astronomy:blackhole"]
+    },
+    {
+      "from": "unfolding:star-ignites", "to": "astronomy:exoplanet", "label": "observed",
+      "text": "Young stars sit in discs of dust that settle into rings, like those imaged round HL Tauri. Since 1995 thousands of planets have been found round other suns.",
+      "support": ["unfolding:star-ignites", "astronomy:exoplanet"]
+    },
+    {
+      "from": "unfolding:red-giant", "to": "elements:c", "label": "model",
+      "text": "Our Sun will swell into a red giant. Ageing giants like it are one of the two forges of carbon; massive stars that explode are the other.",
+      "support": ["unfolding:red-giant", "elements:c"]
+    },
+    {
+      "from": "quantum:atom", "to": "elements:h", "label": "observed",
+      "text": "The atom on Quantum Verse's way down is hydrogen, about a tenth of a nanometre across: the first element.",
+      "support": ["quantum:atom", "elements:h"]
+    },
+    {
+      "from": "quantum:nucleus", "to": "elements:au", "label": "model",
+      "text": "The nucleus on the way down is gold's: 79 protons and 118 neutrons. Gold is thought to come from merging neutron stars.",
+      "support": ["quantum:nucleus", "elements:au"]
+    },
+    {
+      "from": "quantum:cells", "to": "body:blood", "label": "observed",
+      "text": "About 25 trillion red blood cells: most of the cells in your body.",
+      "support": ["quantum:cells", "body:blood"]
+    },
+    {
+      "from": "elements:o", "to": "body:body", "label": "observed",
+      "text": "By mass you are about 65% oxygen.",
+      "support": ["elements:o"]
+    },
+    {
+      "from": "dimensions:curved", "to": "astronomy:einstein", "label": "observed",
+      "text": "Einstein, 1915: mass curves spacetime, and that curve is gravity. Eclipse photographs in 1919 found starlight bent as he predicted.",
+      "support": ["dimensions:curved", "astronomy:einstein"]
+    },
+    {
+      "from": "dimensions:curved", "to": "astronomy:blackhole", "label": "observed",
+      "text": "On 14 September 2015 LIGO felt spacetime ripple: two black holes merging about 1.3 billion years ago.",
+      "support": ["dimensions:curved", "astronomy:blackhole"]
+    },
+    {
+      "from": "philosophy:scientific", "to": "dimensions:point", "label": "math",
+      "text": "Descartes' coordinates turned geometry into algebra: a place becomes a list of numbers, and how many numbers you need is the number of dimensions.",
+      "support": ["philosophy:scientific", "dimensions:point"]
+    },
+    {
+      "from": "philosophy:modern", "to": "dimensions:plane", "label": "record",
+      "text": "Edwin Abbott's Flatland (1884): a Square meets a Sphere, and the fourth dimension enters the popular imagination.",
+      "support": ["philosophy:modern", "dimensions:plane"]
+    },
+    {
+      "from": "philosophy:renaissance", "to": "astronomy:copernicus", "label": "record",
+      "text": "1543: Copernicus put the Sun at the centre, in a book printed the same year as Vesalius's anatomy of the human body.",
+      "support": ["philosophy:renaissance", "astronomy:copernicus"]
+    },
+    {
+      "from": "astronomy:newton", "to": "philosophy:enlightenment", "label": "record",
+      "text": "Newton's one law for the apple and the Moon (1687). Its success suggested reason could find the laws of society as it had the laws of motion.",
+      "support": ["astronomy:newton", "philosophy:enlightenment"]
+    },
+    {
+      "from": "body:brain", "to": "philosophy:scientific", "label": "philosophy",
+      "text": "A brain of about 86 billion neurons. Descartes began from the one thing he could not doubt: that he was thinking.",
+      "support": ["body:brain", "philosophy:scientific"]
+    },
+    {
+      "from": "philosophy:postwar", "to": "mandelbrot:mandelbrot", "label": "record",
+      "text": "Jackson Pollock's drip paintings (1947–50). Physicists later measured fractal patterns in them.",
+      "support": ["philosophy:postwar"]
+    },
+    {
+      "from": "philosophy:network", "to": "tomorrow:journey", "label": null,
+      "text": "Where history reaches today, the Gazette takes over: what was predicted, and what actually happened.",
+      "support": []
+    }
+  ]
+}

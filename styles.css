@@ -209,6 +209,116 @@ footer p { margin: .2rem 0; }
 footer a { color: var(--teal); }
 footer a:hover { color: var(--navy); }
 
+/* The Atlas of Everything */
+.intro p + p { margin-top: .7rem; }
+.atlas { margin: 0 0 2.6rem; }
+.atlas-lede { max-width: 42rem; margin: 0 0 1rem; }
+.map-scroll {
+  overflow-x: auto;
+  background: var(--cream-light);
+  border: 2px solid var(--navy);
+  box-shadow: var(--shadow);
+}
+#map { display: block; width: 100%; min-width: 56rem; height: auto; }
+#map .rule { stroke: var(--navy); stroke-opacity: .18; stroke-dasharray: 2 5; }
+#map .terr { font-family: var(--font-display); font-size: 25px; fill: var(--navy); text-anchor: middle; }
+#map .question { font-family: var(--font-type); font-weight: 700; font-size: 11px; fill: var(--brass-ink); text-anchor: middle; }
+#map .uncharted { font-family: var(--font-stamp); font-size: 22px; letter-spacing: .2em; fill: var(--navy); fill-opacity: .28; text-anchor: middle; text-transform: uppercase; }
+#map .lane { font-family: var(--font-type); font-weight: 700; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+#map .track { stroke-width: 6; stroke-linecap: round; }
+#map .checking { opacity: .38; }
+#map .checking .track { stroke-dasharray: 2 9; }
+#map .stop circle { stroke-width: 3; }
+#map .stop, #map .join { cursor: pointer; outline: none; }
+#map .stop:hover circle, #map .stop:focus-visible circle, #map .stop.lit circle { stroke: var(--coral-ink); stroke-width: 4.5; }
+#map .stop:focus-visible circle { r: 10; }
+#map .join path { fill: none; }
+#map .join .vis { stroke: var(--navy); stroke-opacity: .5; stroke-width: 2; stroke-dasharray: 5 4; }
+#map .join .hit { stroke: transparent; stroke-width: 16; pointer-events: stroke; }
+#map .join:hover .vis, #map .join:focus-visible .vis, #map .join.lit .vis { stroke: var(--coral); stroke-opacity: 1; stroke-width: 4; stroke-dasharray: none; }
+
+.panel {
+  min-height: 9.5rem;
+  margin: 1.4rem 0 1rem;
+  padding: 1rem 1.2rem 1.1rem;
+  background: var(--cream-light);
+  border: 2px solid var(--navy);
+  border-left-width: .6rem;
+}
+.panel h3 { margin: .1rem 0 .4rem; font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; line-height: 1.2; }
+.panel-kicker, .panel-sub, .legend-title {
+  margin: 0;
+  color: var(--coral-ink);
+  font-family: var(--font-type);
+  font-weight: 700;
+  font-size: .72rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.panel-sub { margin-top: 1rem; color: var(--teal); }
+.panel-text { margin: .45rem 0 .7rem; max-width: 44rem; }
+.panel-meta { margin: 0 0 .8rem; }
+.panel-ends, .crossings .ends { margin: .45rem 0 0; font-family: var(--font-type); font-weight: 700; font-size: .85rem; }
+.panel-joins { margin: .3rem 0 0; padding-left: 1.1rem; }
+.end { color: var(--teal); }
+.soon { color: var(--brass-ink); font-size: .75rem; }
+.arrow { color: var(--brass-ink); }
+.when { color: var(--brass-ink); font-family: var(--font-type); font-weight: 700; font-size: .8rem; }
+.linkish {
+  padding: 0;
+  color: var(--teal);
+  background: none;
+  border: 0;
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.linkish:hover { color: var(--navy); }
+button.btn { cursor: pointer; }
+
+.chip {
+  display: inline-block;
+  padding: .05rem .5rem;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+  font-family: var(--font-type);
+  font-weight: 700;
+  font-size: .68rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: .1em;
+}
+.chip-observed { color: #1A5A62; }
+.chip-model { color: #9A4A10; }
+.chip-math { color: #14213D; }
+.chip-record { color: #7A5C00; }
+.chip-spec { color: #7A3E8E; }
+.chip-philosophy { color: #3F6A2E; }
+.chip-tradition { color: #8C2B5A; }
+.chip-art { color: #B23A1A; }
+.chip-route { color: #5A5650; }
+
+.crossings { margin: 0 0 1rem; }
+.crossings summary {
+  cursor: pointer;
+  color: var(--teal);
+  font-family: var(--font-type);
+  font-weight: 700;
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.crossings ol { margin: .8rem 0 0; padding-left: 1.4rem; }
+.crossings li { margin: 0 0 .9rem; }
+.crossings li p { margin: 0; }
+
+.legend { margin: 1rem 0 0; }
+.legend ul { list-style: none; margin: .5rem 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: .35rem 1.2rem; font-size: .92rem; }
+.legend-note { margin: 0; font-size: .92rem; }
+.legend-note a { color: var(--teal); }
+
 :focus-visible {
   outline: 3px solid var(--coral-ink);
   outline-offset: 3px;
