@@ -1,0 +1,95 @@
+{
+  "about": "Crossings that touch a journey still being checked. The page never loads this file. When a journey opens (status live in atlas.json), move its crossings back into atlas.json.",
+  "crossings": [
+    {
+      "from": "quantum:atom",
+      "to": "elements:h",
+      "label": "observed",
+      "text": "The atom on Quantum Verse's way down is hydrogen, about a tenth of a nanometre across: the first element.",
+      "support": [
+        "quantum:atom",
+        "elements:h"
+      ]
+    },
+    {
+      "from": "quantum:nucleus",
+      "to": "elements:au",
+      "label": "model",
+      "text": "The nucleus on the way down is gold's: 79 protons and 118 neutrons. Gold is thought to come from merging neutron stars.",
+      "support": [
+        "quantum:nucleus",
+        "elements:au"
+      ]
+    },
+    {
+      "from": "quantum:cells",
+      "to": "body:blood",
+      "label": "observed",
+      "text": "About 25 trillion red blood cells: most of the cells in your body.",
+      "support": [
+        "quantum:cells",
+        "body:blood"
+      ]
+    },
+    {
+      "from": "dimensions:curved",
+      "to": "astronomy:einstein",
+      "label": "observed",
+      "text": "Einstein, 1915: mass curves spacetime, and that curve is gravity. Eclipse photographs in 1919 found starlight bent as he predicted.",
+      "support": [
+        "dimensions:curved",
+        "astronomy:einstein"
+      ]
+    },
+    {
+      "from": "dimensions:curved",
+      "to": "astronomy:blackhole",
+      "label": "observed",
+      "text": "On 14 September 2015 LIGO felt spacetime ripple: two black holes merging about 1.3 billion years ago.",
+      "support": [
+        "dimensions:curved",
+        "astronomy:blackhole"
+      ]
+    },
+    {
+      "from": "philosophy:scientific",
+      "to": "dimensions:point",
+      "label": "math",
+      "text": "Descartes' coordinates turned geometry into algebra: a place becomes a list of numbers, and how many numbers you need is the number of dimensions.",
+      "support": [
+        "philosophy:scientific",
+        "dimensions:point"
+      ]
+    },
+    {
+      "from": "philosophy:modern",
+      "to": "dimensions:plane",
+      "label": "record",
+      "text": "Edwin Abbott's Flatland (1884): a Square meets a Sphere, and the fourth dimension enters the popular imagination.",
+      "support": [
+        "philosophy:modern",
+        "dimensions:plane"
+      ]
+    },
+    {
+      "from": "technology:chip",
+      "to": "quantum:virus",
+      "label": "observed",
+      "text": "A modern chip carries tens of billions of transistors, each far smaller than a virus. A coronavirus is about a tenth of a micrometre wide.",
+      "support": [
+        "technology:chip",
+        "quantum:virus"
+      ]
+    },
+    {
+      "from": "technology:crispr",
+      "to": "quantum:dna",
+      "label": "record",
+      "text": "The order of DNA's bases spells out instructions for building you. Since 2012, Cas9 can be programmed to cut almost any sequence chosen.",
+      "support": [
+        "technology:crispr",
+        "quantum:dna"
+      ]
+    }
+  ]
+}

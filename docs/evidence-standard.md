@@ -45,7 +45,7 @@ A crossing joins a stop in one journey to a stop in another, and is the only tex
 
 ## Journeys still being checked
 
-A journey whose sources have not all been read is marked `"status": "checking"`. It appears on the map, faint and unlinked, and the test fails if the page links it. Quantum Verse and Higher Dimensions are here: their own science policies say their sources must be read before they go public. Once that is done, set `"status": "live"` and add their cards to the shelf.
+A journey whose sources have not all been read is marked `"status": "checking"`. It appears on the map, faint and unlinked, and the test fails if the page links it. Crossings that touch it wait in `data/held-crossings.json`, which the page never loads, because a crossing repeats its stops' claims and would publish them; the test fails if one is left on the map. Quantum Verse and Higher Dimensions are here: their own science policies say their sources must be read before they go public. Once that is done, set `"status": "live"`, move their crossings back into `data/atlas.json`, and add their cards to the shelf.
 
 ## Where this came from
 

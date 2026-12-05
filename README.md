@@ -15,7 +15,7 @@ A transit map. The six territories (Cosmos, Reality, Life, Mind, Creation, Beyon
 | `atlas.js` | Draws the map. No dependencies. |
 | `docs/evidence-standard.md` | The shared evidence labels, how each journey's own labels map to them, and the rules for crossings. |
 
-Crossings add no new facts: each one only repeats what its two stops already say, and those stops carry the sources. Journeys whose sources are still being checked (Quantum Verse, Higher Dimensions) show on the map faint and unlinked until they open.
+Crossings add no new facts: each one only repeats what its two stops already say, and those stops carry the sources. Journeys whose sources are still being checked (Quantum Verse, Higher Dimensions) show on the map faint and unlinked until they open; their crossings wait in `data/held-crossings.json`.
 
 ## Working on it
 

@@ -66,9 +66,27 @@ test("every crossing joins two stops in different journeys, with a label and sup
   }
 });
 
+const checking = new Set(atlas.journeys.filter((j) => j.status === "checking").map((j) => j.id));
+const held = JSON.parse(read("data/held-crossings.json")).crossings;
+
 test("journeys still being checked are on the map but never linked", () => {
-  const checking = atlas.journeys.filter((j) => j.status === "checking");
-  for (const j of checking) assert.ok(!html.includes(j.url), `index.html links ${j.title}, which is still being checked`);
+  for (const j of atlas.journeys.filter((j) => checking.has(j.id)))
+    assert.ok(!html.includes(j.url), `index.html links ${j.title}, which is still being checked`);
+});
+
+test("no crossing on the map touches a journey still being checked", () => {
+  for (const c of atlas.crossings)
+    for (const end of [c.from, c.to])
+      assert.ok(!checking.has(end.split(":")[0]), `${c.from} → ${c.to} repeats claims from ${end}, still being checked: move it to data/held-crossings.json`);
+});
+
+test("held crossings wait only for journeys still being checked, and still join real stops", () => {
+  for (const c of held) {
+    const name = `${c.from} → ${c.to}`;
+    assert.ok(stop.has(c.from) && stop.has(c.to), `${name}: a stop no longer exists`);
+    assert.ok([c.from, c.to].some((e) => checking.has(e.split(":")[0])), `${name} no longer needs holding: move it back to data/atlas.json`);
+    assert.ok(LABELS.has(c.label) && c.support.length, `${name}: label or support missing`);
+  }
 });
 
 test("the page has a no-script shelf and loads the map", () => {
