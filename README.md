@@ -1,6 +1,6 @@
 # Tomorrow Gazette's Infinite Frontier
 
-The public home page of Honey Badger Labs: journeys through the cosmos, reality, life and mind, joined on one map, **the Atlas of Everything**. The Gazette's archive and its Journey Through Tomorrow sit beside them: the Gazette keeps people curious about what is happening, and the Frontier lets them explore why it matters.
+The public home page of Honey Badger Labs: journeys through the cosmos, reality, life, mind and what we build, joined on one map, **the Atlas of Everything**. The Gazette's archive and its Journey Through Tomorrow sit beside them: the Gazette keeps people curious about what is happening, and the Frontier lets them explore why it matters.
 
 Published with GitHub Pages from `main` at **https://honey-badger-labs.github.io/**.
 

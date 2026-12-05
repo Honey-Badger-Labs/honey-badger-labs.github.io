@@ -10,7 +10,7 @@ One set of labels for everything in Tomorrow Gazette's Infinite Frontier. Each j
 | `model` | Model-dependent | It follows from observations through a well-tested theory or model, with its assumptions | The first 380,000 years; quarks inside a proton; where gold was made |
 | `math` | Mathematics | It is true as mathematics and claims nothing about our world | The tesseract; the Mandelbrot set |
 | `record` | Historical record | Historical sources document who did what, and when | Copernicus's book, 1543 |
-| `spec` | Speculative | A serious idea that experiments have not confirmed | Curled-up extra dimensions; string theory |
+| `spec` | Speculative or disputed | A serious idea that evidence has not settled: an untested theory, or a question scholars still dispute | String theory; how the pyramids were raised; when Zarathustra lived |
 | `philosophy` | Philosophical | An argument or interpretation that evidence cannot settle, at least not yet | Descartes' *cogito*; whether time really flows |
 | `tradition` | Belief and tradition | A documented religious, spiritual or cultural view, reported and not endorsed | The sky as a veil with holes in it |
 | `art` | Artistic | A metaphor, a picture to think with, or an invented bridge | An eye read into a nebula; the Planck-scale foam |
@@ -26,6 +26,9 @@ Never let one label borrow another's authority. Do not present belief as evidenc
 | The Unfolding, Quantum Verse | Observed, Model-dependent, Artistic interpretation | `observed`, `model`, `art` |
 | Higher Dimensions | Established physics, Mathematics, Speculative, Metaphor | `observed`, `math`, `spec`, `art` |
 | Astronomy Through the Ages | Observed, Measured, Model, Myth | `observed`, `observed`, `model`, `tradition` |
+| Engineering Through the Ages | Built, Recorded, Reconstructed, Legend, Measured | `observed`, `record`, `spec`, `tradition`, `observed` |
+| Religion Through the Ages | Belief, History, Evidence, Debated, Counted | `tradition`, `record`, `observed`, `spec`, `observed` |
+| Technology Through the Ages | Found, Recorded, Debated, Measured, Made with AI | `observed`, `record`, `spec`, `observed`, `record` |
 | Psychedelic Mandelbrot | (mathematics throughout; colours are artistic choices) | `math` |
 | The Elements, Human Body, Philosophy | No label per stage yet; sources on the page | (none; crossings carry the label) |
 
@@ -46,4 +49,4 @@ A journey whose sources have not all been read is marked `"status": "checking"`.
 
 ## Where this came from
 
-This merges the four-label scheme the journeys already use with a five-level scale proposed in planning (Established, Theoretical, Speculative, Philosophical, Belief and tradition). Established becomes Observed or Model-dependent, depending on whether the thing was seen or inferred. Theoretical is split between Model-dependent (well tested) and Speculative (not tested). `record`, `math` and `art` were added because the journeys need them.
+This merges the four-label scheme the journeys already use with a five-level scale proposed in planning (Established, Theoretical, Speculative, Philosophical, Belief and tradition). Established becomes Observed or Model-dependent, depending on whether the thing was seen or inferred. Theoretical is split between Model-dependent (well tested) and Speculative (not tested). `record`, `math` and `art` were added because the journeys need them. Speculative also covers questions scholars dispute (the Debated labels of Religion and Technology), since both mean the evidence has not settled it. Technology's last stage is labelled Made with AI on its page; that is a disclosure, so on the map it counts as `record`.

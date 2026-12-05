@@ -8,7 +8,8 @@
   var COL = 200, TOP = 196, BOTTOM = 34, H = 760, W = 1200;
   var INK = {
     unfolding: "#1A5A62", astronomy: "#14213D", quantum: "#7A3E8E", dimensions: "#E4572E",
-    mandelbrot: "#B8336A", elements: "#A88412", body: "#B23A1A", philosophy: "#4F7A3A", tomorrow: "#22201E"
+    mandelbrot: "#B8336A", elements: "#A88412", body: "#B23A1A", philosophy: "#4F7A3A", tomorrow: "#22201E",
+    religion: "#8C2B5A", engineering: "#C25A1F", technology: "#2E7D5B"
   };
 
   var atlas, labels = {}, stops = {}, journeys = {}, crossings = [], selected = null;

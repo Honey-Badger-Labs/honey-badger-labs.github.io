@@ -31,8 +31,13 @@ function arrayAt(src, marker) {
     else if (c === "[") depth++;
     else if (c === "]" && --depth === 0) break;
   }
-  return Function('"use strict";return (' + src.slice(j, k + 1) + ")")();
+  // Unknown names (a drawing's constants, say) read as undefined: only the text fields are kept.
+  const scope = new Proxy({}, { has: () => true, get: (t, name) => name === Symbol.unscopables ? undefined : globalThis[name] });
+  return Function("scope", "with (scope) { return (" + src.slice(j, k + 1) + "); }")(scope);
 }
+// The "Through the Ages" atlases share one engine: a stage array S of {id, y, t, chip, ...}.
+const ages = (repo, first) => () => arrayAt(read(repo, "index.html"), `{id:"${first}"`)
+  .map(s => ({ id: s.id, title: s.t, label: s.chip, hash: s.id, when: s.y }));
 
 const readers = {
   "the-unfolding": () => json("the-unfolding", "data/events.json").events
@@ -43,8 +48,10 @@ const readers = {
     .map(s => ({ id: s.id, title: s.title, label: s.label, hash: s.id })),
   "psychedelic-mandelbrot": () => json("psychedelic-mandelbrot", "data/sets.json").sets
     .map(s => ({ id: s.id, title: s.title || s.name, label: "math", hash: s.id })),
-  "astronomy": () => arrayAt(read("astronomy", "index.html"), '{id:"veil"')
-    .map(s => ({ id: s.id, title: s.t, label: s.chip, hash: s.id, when: s.y })),
+  "astronomy": ages("astronomy", "veil"),
+  "engineering": ages("engineering", "jericho"),
+  "religion": ages("religion", "burial"),
+  "technology": ages("technology", "stone"),
   "philosophy": () => arrayAt(read("philosophy", "index.html"), '{id:"axial"')
     .map(e => ({ id: e.id, title: e.n, label: null, hash: e.id, when: e.y })),
   "biology": () => {
