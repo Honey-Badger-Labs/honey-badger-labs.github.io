@@ -1346,5 +1346,68 @@
     "when": "2022 to today"
    }
   ]
+ },
+ "sourcing": {
+  "unfolding": "stage",
+  "astronomy": "none",
+  "quantum": "stage",
+  "dimensions": "stage",
+  "mandelbrot": "stage",
+  "elements": "page",
+  "body": "page",
+  "philosophy": "none",
+  "religion": "none",
+  "engineering": "none",
+  "technology": "none"
+ },
+ "cited": {
+  "unfolding:openstax-cmb": {
+   "title": "The Cosmic Microwave Background (Astronomy 2e, 29.4)",
+   "publisher": "OpenStax",
+   "url": "https://openstax.org/books/astronomy/pages/29-4-the-cosmic-microwave-background",
+   "scope": "stage"
+  },
+  "elements:science": {
+   "title": "Science, 2019",
+   "publisher": "science.org",
+   "url": "https://www.science.org/doi/10.1126/science.aau9540",
+   "scope": "page"
+  },
+  "elements:sdss": {
+   "title": "SDSS chart",
+   "publisher": "blog.sdss.org",
+   "url": "https://blog.sdss.org/2017/01/09/origin-of-the-elements-in-the-solar-system/",
+   "scope": "page"
+  },
+  "unfolding:physicstoday-sgra": {
+   "title": "A portrait of the black hole at the heart of the Milky Way",
+   "publisher": "Physics Today",
+   "url": "https://physicstoday.aip.org/news/a-portrait-of-the-black-hole-at-the-heart-of-the-milky-way",
+   "scope": "stage"
+  },
+  "unfolding:nasa-black-hole-warped": {
+   "title": "NASA Visualization Shows a Black Hole's Warped World",
+   "publisher": "NASA Goddard",
+   "url": "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world",
+   "scope": "stage"
+  },
+  "unfolding:eso-hl-tau": {
+   "title": "Revolutionary ALMA Image Reveals Planetary Genesis (eso1436)",
+   "publisher": "ESO",
+   "url": "https://www.eso.org/public/news/eso1436/",
+   "scope": "stage"
+  },
+  "unfolding:space-sun": {
+   "title": "Earth's sun: Facts about the sun's age, size and history",
+   "publisher": "Space.com",
+   "url": "https://space.com/sun",
+   "scope": "stage"
+  },
+  "unfolding:eso-pi1-gruis": {
+   "title": "Giant bubbles observed on red giant star's surface (ESO press release)",
+   "publisher": "Astronomy Now",
+   "url": "https://astronomynow.com/2017/12/29/giant-bubbles-observed-on-red-giant-stars-surface/",
+   "scope": "stage"
+  }
  }
 }

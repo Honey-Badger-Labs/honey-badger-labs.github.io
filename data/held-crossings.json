@@ -1,95 +1,916 @@
 {
-  "about": "Crossings that touch a journey still being checked. The page never loads this file. When a journey opens (status live in atlas.json), move its crossings back into atlas.json.",
-  "crossings": [
+ "about": "Crossings waiting to go on the map, each with the reasons it waits (held): 'unsourced' (a claim whose journey cites no source for it yet), 'checking' (it touches a journey whose sources are still being read) or 'upcoming' (it touches a journey not yet on the map). The page never loads this file. npm test fails when a crossing no longer has a reason to wait, so it can be moved back.",
+ "crossings": [
+  {
+   "from": "elements:o",
+   "to": "body:body",
+   "label": "observed",
+   "text": "By mass you are about 65% oxygen.",
+   "claims": [
     {
-      "from": "quantum:atom",
-      "to": "elements:h",
-      "label": "observed",
-      "text": "The atom on Quantum Verse's way down is hydrogen, about a tenth of a nanometre across: the first element.",
-      "support": [
-        "quantum:atom",
-        "elements:h"
-      ]
+     "says": "By mass you are about 65% oxygen.",
+     "stop": "elements:o",
+     "quote": "By mass you are about 65% oxygen",
+     "sources": [],
+     "label": "observed"
     },
     {
-      "from": "quantum:nucleus",
-      "to": "elements:au",
-      "label": "model",
-      "text": "The nucleus on the way down is gold's: 79 protons and 118 neutrons. Gold is thought to come from merging neutron stars.",
-      "support": [
-        "quantum:nucleus",
-        "elements:au"
-      ]
-    },
-    {
-      "from": "quantum:cells",
-      "to": "body:blood",
-      "label": "observed",
-      "text": "About 25 trillion red blood cells: most of the cells in your body.",
-      "support": [
-        "quantum:cells",
-        "body:blood"
-      ]
-    },
-    {
-      "from": "dimensions:curved",
-      "to": "astronomy:einstein",
-      "label": "observed",
-      "text": "Einstein, 1915: mass curves spacetime, and that curve is gravity. Eclipse photographs in 1919 found starlight bent as he predicted.",
-      "support": [
-        "dimensions:curved",
-        "astronomy:einstein"
-      ]
-    },
-    {
-      "from": "dimensions:curved",
-      "to": "astronomy:blackhole",
-      "label": "observed",
-      "text": "On 14 September 2015 LIGO felt spacetime ripple: two black holes merging about 1.3 billion years ago.",
-      "support": [
-        "dimensions:curved",
-        "astronomy:blackhole"
-      ]
-    },
-    {
-      "from": "philosophy:scientific",
-      "to": "dimensions:point",
-      "label": "math",
-      "text": "Descartes' coordinates turned geometry into algebra: a place becomes a list of numbers, and how many numbers you need is the number of dimensions.",
-      "support": [
-        "philosophy:scientific",
-        "dimensions:point"
-      ]
-    },
-    {
-      "from": "philosophy:modern",
-      "to": "dimensions:plane",
-      "label": "record",
-      "text": "Edwin Abbott's Flatland (1884): a Square meets a Sphere, and the fourth dimension enters the popular imagination.",
-      "support": [
-        "philosophy:modern",
-        "dimensions:plane"
-      ]
-    },
-    {
-      "from": "technology:chip",
-      "to": "quantum:virus",
-      "label": "observed",
-      "text": "A modern chip carries tens of billions of transistors, each far smaller than a virus. A coronavirus is about a tenth of a micrometre wide.",
-      "support": [
-        "technology:chip",
-        "quantum:virus"
-      ]
-    },
-    {
-      "from": "technology:crispr",
-      "to": "quantum:dna",
-      "label": "record",
-      "text": "The order of DNA's bases spells out instructions for building you. Since 2012, Cas9 can be programmed to cut almost any sequence chosen.",
-      "support": [
-        "technology:crispr",
-        "quantum:dna"
-      ]
+     "says": "By mass you are about 65% oxygen.",
+     "stop": "body:body",
+     "quote": "oxygen 65%",
+     "sources": [],
+     "label": "observed"
     }
-  ]
+   ],
+   "held": [
+    "unsourced"
+   ],
+   "note": "Neither The Elements nor Human Body names a source for the body's make-up."
+  },
+  {
+   "from": "philosophy:renaissance",
+   "to": "astronomy:copernicus",
+   "label": "model",
+   "text": "1543: Copernicus put the Sun at the centre, in a book printed the same year as Vesalius's anatomy of the human body.",
+   "claims": [
+    {
+     "says": "Copernicus put the Sun at the centre",
+     "stop": "astronomy:copernicus",
+     "quote": "put the Sun at the centre",
+     "sources": [],
+     "label": "model"
+    },
+    {
+     "says": "1543:",
+     "stop": "philosophy:renaissance",
+     "quote": "Vesalius’s anatomy and Copernicus’s heliocentrism were both printed in 1543",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "in a book printed the same year as Vesalius's anatomy of the human body.",
+     "stop": "philosophy:renaissance",
+     "quote": "Vesalius’s anatomy and Copernicus’s heliocentrism were both printed in 1543",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "unsourced"
+   ],
+   "note": "Was labelled Historical record; the Astronomy stage is labelled Model, so the crossing is Model-dependent."
+  },
+  {
+   "from": "astronomy:newton",
+   "to": "philosophy:enlightenment",
+   "label": "philosophy",
+   "text": "Newton's one law for the apple and the Moon (1687). Its success suggested reason could find the laws of society as it had the laws of motion.",
+   "claims": [
+    {
+     "says": "Newton's one law for the apple and the Moon (1687).",
+     "stop": "astronomy:newton",
+     "quote": [
+      "One law for the apple and the Moon",
+      "Principia (1687)"
+     ],
+     "sources": [],
+     "label": "model"
+    },
+    {
+     "says": "Its success suggested reason could find the laws of society as it had the laws of motion.",
+     "stop": "philosophy:enlightenment",
+     "quote": "Newton’s success suggested reason could find the laws of society as it had the laws of motion.",
+     "sources": [],
+     "label": "philosophy"
+    }
+   ],
+   "held": [
+    "unsourced"
+   ],
+   "note": "Was labelled Historical record; its second sentence is an interpretation, so the crossing is Philosophical."
+  },
+  {
+   "from": "body:brain",
+   "to": "philosophy:scientific",
+   "label": "philosophy",
+   "text": "A brain of about 86 billion neurons. Descartes began from the one thing he could not doubt: that he was thinking.",
+   "claims": [
+    {
+     "says": "A brain of about 86 billion neurons.",
+     "stop": "body:brain",
+     "quote": "86 billion neurons",
+     "sources": [
+      "body:azevedo-2009"
+     ],
+     "label": "observed"
+    },
+    {
+     "says": "Descartes began from the one thing he could not doubt: that he was thinking.",
+     "stop": "philosophy:scientific",
+     "quote": [
+      "Descartes in the certainty of the thinking self",
+      "Cogito, ergo sum."
+     ],
+     "sources": [],
+     "label": "philosophy"
+    }
+   ],
+   "held": [
+    "unsourced"
+   ]
+  },
+  {
+   "from": "philosophy:postwar",
+   "to": "mandelbrot:mandelbrot",
+   "label": "spec",
+   "text": "Jackson Pollock's drip paintings (1947–50). Some physicists report fractal patterns in them; others dispute the analysis.",
+   "claims": [
+    {
+     "says": "Jackson Pollock's drip paintings (1947–50).",
+     "stop": "philosophy:postwar",
+     "quote": "Drip paintings (1947–50)",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "Some physicists report fractal patterns in them; others dispute the analysis.",
+     "stop": "philosophy:postwar",
+     "quote": "Some physicists report fractal patterns in them; others dispute the analysis.",
+     "sources": [],
+     "label": "spec"
+    }
+   ],
+   "held": [
+    "unsourced"
+   ],
+   "note": "Philosophy's era text also stated the fractal finding as fact; Philosophy PR #1 now marks it disputed there too."
+  },
+  {
+   "from": "religion:gobekli",
+   "to": "engineering:jericho",
+   "label": "observed",
+   "text": "Before farming had taken hold, people raised stone pillars up to five metres tall at Göbekli Tepe. At Jericho, villagers with no metal, wheel or writing built a stone tower eight and a half metres tall.",
+   "claims": [
+    {
+     "says": "Before farming had taken hold, people raised stone pillars up to five metres tall at Göbekli Tepe.",
+     "stop": "religion:gobekli",
+     "quote": "before farming had taken hold, hunter-gatherers on a hill in Anatolia raised rings of T-shaped limestone pillars up to five metres tall",
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "At Jericho, villagers with no metal, wheel or writing built a stone tower eight and a half metres tall.",
+     "stop": "engineering:jericho",
+     "quote": [
+      "villagers at Jericho built a round stone tower eight and a half metres tall",
+      "They had no metal, no wheel and no writing."
+     ],
+     "sources": [],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ],
+   "note": "Was 'five-metre stone pillars'; the stage says up to five metres."
+  },
+  {
+   "from": "religion:ziggurat",
+   "to": "technology:writing",
+   "label": "record",
+   "text": "In Sumer every city belonged to a god who lived in its temple. The first writing kept the temples' books: barley, beer, sheep and workers' rations.",
+   "claims": [
+    {
+     "says": "In Sumer every city belonged to a god who lived in its temple.",
+     "stop": "religion:ziggurat",
+     "quote": "In Sumer every city belonged to a god, who lived in a temple at its heart",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "The first writing kept the temples' books: barley, beer, sheep and workers' rations.",
+     "stop": "technology:writing",
+     "quote": "The oldest tablets from Uruk record barley, beer, sheep and workers' rations: it began as bookkeeping for temples.",
+     "sources": [],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:aten",
+   "to": "astronomy:nut",
+   "label": "tradition",
+   "text": "In Egypt the sky goddess Nut swallowed the Sun each evening and bore it again at dawn. Akhenaten set the Sun's disc, the Aten, above all other gods.",
+   "claims": [
+    {
+     "says": "In Egypt the sky goddess Nut swallowed the Sun each evening and bore it again at dawn.",
+     "stop": "astronomy:nut",
+     "quote": "Each evening she swallowed the Sun and each dawn gave birth to it again.",
+     "sources": [],
+     "label": "tradition"
+    },
+    {
+     "says": "Akhenaten set the Sun's disc, the Aten, above all other gods.",
+     "stop": "religion:aten",
+     "quote": "He set the sun's disc, the Aten, above all other gods",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:buddha",
+   "to": "philosophy:axial",
+   "label": "tradition",
+   "text": "The Buddha taught that suffering arises from craving, and that there is a path to its end.",
+   "claims": [
+    {
+     "says": "The Buddha taught that suffering arises from craving, and that there is a path to its end.",
+     "stop": "religion:buddha",
+     "quote": "life involves suffering; it arises from craving; it can end; and there is a path",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:dao",
+   "to": "philosophy:axial",
+   "label": "tradition",
+   "text": "Confucius taught humaneness and ritual propriety. The Daodejing taught the other path: yield, like water.",
+   "claims": [
+    {
+     "says": "Confucius taught humaneness and ritual propriety.",
+     "stop": "religion:dao",
+     "quote": "Confucius (551–479 BCE) taught that harmony comes from humaneness (ren) and ritual propriety (li)",
+     "sources": [],
+     "label": "tradition"
+    },
+    {
+     "says": "The Daodejing taught the other path: yield, like water.",
+     "stop": "philosophy:axial",
+     "quote": "Yield like water",
+     "sources": [],
+     "label": "tradition"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:rose",
+   "to": "engineering:gothic",
+   "label": "record",
+   "text": "Flying buttresses carried the push of the vaults outside, so the walls could become glass. Abbot Suger believed beautiful light could lift the mind toward God.",
+   "claims": [
+    {
+     "says": "Flying buttresses carried the push of the vaults outside, so the walls could become glass.",
+     "stop": "engineering:gothic",
+     "quote": [
+      "flying buttresses carry the outward push over the side aisles and down to the ground",
+      "Between, the walls could become glass."
+     ],
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "Abbot Suger believed beautiful light could lift the mind toward God.",
+     "stop": "religion:rose",
+     "quote": "believing that beautiful light could lift the mind toward God",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:sutra",
+   "to": "technology:printing",
+   "label": "record",
+   "text": "The Diamond Sutra, printed from wooden blocks in 868, is the oldest printed book with a date: nearly six centuries before Gutenberg.",
+   "claims": [
+    {
+     "says": "The Diamond Sutra, printed from wooden blocks in 868, is the oldest printed book with a date: nearly six centuries before Gutenberg.",
+     "stop": "religion:sutra",
+     "quote": [
+      "printed from carved wooden blocks",
+      "made in 868 CE",
+      "It is the oldest printed book with a date, nearly six centuries before Gutenberg."
+     ],
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:reformation",
+   "to": "technology:printing",
+   "label": "record",
+   "text": "In 1517 Luther sent out his 95 Theses. Printing presses copied his writings by the hundred thousand, and Western Christianity split.",
+   "claims": [
+    {
+     "says": "In 1517 Luther sent out his 95 Theses.",
+     "stop": "religion:reformation",
+     "quote": "On 31 October 1517 Martin Luther sent his 95 Theses",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "Printing presses copied his writings by the hundred thousand, and Western Christianity split.",
+     "stop": "religion:reformation",
+     "quote": [
+      "printing presses copied his writings by the hundred thousand",
+      "Western Christianity split into Catholic and Protestant"
+     ],
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ],
+   "note": "Was '1517: printing presses copied Luther's writings', which dated the copying rather than the Theses."
+  },
+  {
+   "from": "religion:doubt",
+   "to": "philosophy:romantic",
+   "label": "record",
+   "text": "1859: Darwin's On the Origin of Species explained life's variety as one branching tree, without a design for each kind.",
+   "claims": [
+    {
+     "says": "1859: Darwin's On the Origin of Species explained life's variety",
+     "stop": "religion:doubt",
+     "quote": "In 1859 Darwin's On the Origin of Species explained life's variety without a design for each kind.",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "as one branching tree, without a design for each kind.",
+     "stop": "philosophy:romantic",
+     "quote": "all life as one branching tree",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "religion:doubt",
+   "to": "philosophy:modern",
+   "label": "record",
+   "text": "1882: Nietzsche wrote that God is dead, and we have killed him: a warning about what would follow, not a boast.",
+   "claims": [
+    {
+     "says": "1882: Nietzsche wrote that God is dead, and we have killed him: a warning about what would follow, not a boast.",
+     "stop": "religion:doubt",
+     "quote": "In 1882 Nietzsche wrote ‘God is dead … and we have killed him’, not as a boast but as a warning about what would follow.",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "engineering:nif",
+   "to": "unfolding:fusion-ignites",
+   "label": "model",
+   "text": "Fusing hydrogen is what lights a star. In 2022 a capsule of hydrogen fuel at the National Ignition Facility gave out more energy than was put into the fuel.",
+   "claims": [
+    {
+     "says": "Fusing hydrogen is what lights a star.",
+     "stop": "unfolding:fusion-ignites",
+     "quote": "hydrogen nuclei repel each other until heat and pressure force some close enough to fuse, each fusion releasing energy",
+     "sources": [
+      "unfolding:nasa-solar-interior",
+      "unfolding:eurofusion-sun"
+     ],
+     "label": "model"
+    },
+    {
+     "says": "In 2022 a capsule of hydrogen fuel at the National Ignition Facility gave out more energy than was put into the fuel.",
+     "stop": "engineering:nif",
+     "quote": "the first time a fusion experiment in the laboratory gave out more energy than was put into the fuel",
+     "sources": [],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ],
+   "note": "Was labelled Observed; the Unfolding stage is Model-dependent, so the crossing is too."
+  },
+  {
+   "from": "engineering:pile",
+   "to": "elements:u",
+   "label": "model",
+   "text": "In 1942 Fermi's pile of graphite and uranium kept a chain reaction going on its own. Uranium ore at Oklo in Gabon had done it by itself about 1.7 billion years earlier.",
+   "claims": [
+    {
+     "says": "In 1942 Fermi's pile of graphite and uranium kept a chain reaction going on its own.",
+     "stop": "engineering:pile",
+     "quote": [
+      "On 2 December 1942",
+      "the neutron count kept rising on its own"
+     ],
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "Uranium ore at Oklo in Gabon had done it by itself about 1.7 billion years earlier.",
+     "stop": "elements:u",
+     "quote": "About 1.7 billion years ago, uranium ore at Oklo in Gabon went critical by itself",
+     "sources": [],
+     "label": "model"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "engineering:archimedes",
+   "to": "philosophy:hellenistic",
+   "label": "tradition",
+   "text": "Archimedes proved the law of the lever: weights balance at distances in inverse proportion to their size.",
+   "claims": [
+    {
+     "says": "Archimedes proved the law of the lever: weights balance at distances in inverse proportion to their size.",
+     "stop": "engineering:archimedes",
+     "quote": "Archimedes proved the law of the lever: weights balance at distances in inverse proportion to their size.",
+     "sources": [],
+     "label": "tradition"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ],
+   "note": "Was labelled Historical record, but the Engineering stage is labelled Legend. The stage mixes a proof with legends; Engineering should label them apart."
+  },
+  {
+   "from": "engineering:florence",
+   "to": "philosophy:renaissance",
+   "label": "record",
+   "text": "Brunelleschi raised Florence's dome without centring, the wooden frame a dome normally rested on while it was built.",
+   "claims": [
+    {
+     "says": "Brunelleschi raised Florence's dome without centring,",
+     "stop": "philosophy:renaissance",
+     "quote": "raised Florence’s dome without centring",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "the wooden frame a dome normally rested on while it was built.",
+     "stop": "engineering:florence",
+     "quote": "the wooden centring a dome normally rested on while it was built",
+     "sources": [],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "engineering:jazari",
+   "to": "technology:antikythera",
+   "label": "record",
+   "text": "Nothing as complex as the Antikythera mechanism's gears survives for a thousand years after it. In 1206 al-Jazari wrote down how to build fifty geared machines.",
+   "claims": [
+    {
+     "says": "Nothing as complex as the Antikythera mechanism's gears survives for a thousand years after it.",
+     "stop": "technology:antikythera",
+     "quote": "Nothing as complex survives for more than a thousand years after it.",
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "In 1206 al-Jazari wrote down how to build fifty geared machines.",
+     "stop": "engineering:jazari",
+     "quote": [
+      "1206",
+      "wrote down how to build fifty machines"
+     ],
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "astronomy:babylon",
+   "to": "technology:antikythera",
+   "label": "record",
+   "text": "Babylonian records gave the 18-year cycle that predicts eclipses. The Antikythera mechanism, turned by a handle, predicted eclipses years ahead.",
+   "claims": [
+    {
+     "says": "Babylonian records gave the 18-year cycle that predicts eclipses.",
+     "stop": "astronomy:babylon",
+     "quote": "From those records came the zodiac, the 360-degree circle, and the 18-year cycle that lets you predict eclipses.",
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "The Antikythera mechanism, turned by a handle, predicted eclipses years ahead.",
+     "stop": "technology:antikythera",
+     "quote": "Turn a handle, and the Antikythera mechanism showed the positions of the Sun and Moon, the phase of the Moon, and predicted eclipses years ahead.",
+     "sources": [],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:printing",
+   "to": "philosophy:renaissance",
+   "label": "record",
+   "text": "Around 1450 in Mainz, Gutenberg printed with metal movable type. By 1500, presses had printed millions of books.",
+   "claims": [
+    {
+     "says": "Around 1450 in Mainz, Gutenberg printed with metal movable type.",
+     "stop": "technology:printing",
+     "quote": "In Mainz around 1450, Johannes Gutenberg combined metal type cast in a hand mould",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "By 1500, presses had printed millions of books.",
+     "stop": "technology:printing",
+     "quote": "By 1500, presses in hundreds of European towns had printed millions of books.",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:zero",
+   "to": "philosophy:faith",
+   "label": "record",
+   "text": "628: Brahmagupta gave the first written rules for calculating with zero and with negative numbers.",
+   "claims": [
+    {
+     "says": "628: Brahmagupta gave the first written rules for calculating with zero and with negative numbers.",
+     "stop": "philosophy:faith",
+     "quote": "The first written rules for calculating with zero and negative numbers (628).",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:clock",
+   "to": "philosophy:scientific",
+   "label": "record",
+   "text": "1656: Huygens built a clock regulated by a pendulum, and precise time made precise science possible.",
+   "claims": [
+    {
+     "says": "1656: Huygens built a clock regulated by a pendulum,",
+     "stop": "technology:clock",
+     "quote": "On Christmas Day 1656 Christiaan Huygens built a clock regulated by a pendulum",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "and precise time made precise science possible.",
+     "stop": "technology:clock",
+     "quote": "Precise time made precise science possible",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:lovelace",
+   "to": "philosophy:romantic",
+   "label": "record",
+   "text": "1843: Ada Lovelace's notes on Babbage's Analytical Engine held what is often called the first published computer program, and imagined it composing music.",
+   "claims": [
+    {
+     "says": "1843: Ada Lovelace's notes on Babbage's Analytical Engine held what is often called the first published computer program,",
+     "stop": "technology:lovelace",
+     "quote": [
+      "1843",
+      "often called the first published computer program"
+     ],
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "and imagined it composing music.",
+     "stop": "philosophy:romantic",
+     "quote": "Ada Lovelace imagined the Analytical Engine composing music.",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ],
+   "note": "Was 'held the first published program'; the stage says it is often called that."
+  },
+  {
+   "from": "technology:turing",
+   "to": "philosophy:modern",
+   "label": "record",
+   "text": "1936: Alan Turing imagined a universal machine, one that could imitate any other.",
+   "claims": [
+    {
+     "says": "1936: Alan Turing imagined a universal machine, one that could imitate any other.",
+     "stop": "technology:turing",
+     "quote": [
+      "In 1936 Alan Turing imagined a machine",
+      "He proved that one such machine could imitate any other: a universal machine."
+     ],
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:now",
+   "to": "tomorrow:journey",
+   "label": null,
+   "text": "From the newest tools to what comes next: the Gazette checks what was predicted against what actually happened.",
+   "claims": [],
+   "held": [
+    "upcoming"
+   ]
+  },
+  {
+   "from": "quantum:atom",
+   "to": "elements:h",
+   "label": "observed",
+   "text": "The atom on Quantum Verse's way down is hydrogen, about a tenth of a nanometre across.",
+   "claims": [
+    {
+     "says": "The atom on Quantum Verse's way down is hydrogen, about a tenth of a nanometre across.",
+     "stop": "quantum:atom",
+     "quote": "A hydrogen atom is about a tenth of a nanometre across.",
+     "sources": [
+      "quantum:nist-bohr"
+     ],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "checking"
+   ],
+   "note": "Dropped 'the first element', which neither stage says."
+  },
+  {
+   "from": "quantum:nucleus",
+   "to": "elements:au",
+   "label": "model",
+   "text": "The nucleus on the way down is gold's: 79 protons and 118 neutrons. Gold is thought to come from merging neutron stars.",
+   "claims": [
+    {
+     "says": "The nucleus on the way down is gold's: 79 protons and 118 neutrons.",
+     "stop": "quantum:nucleus",
+     "quote": "A gold nucleus packs 79 protons and 118 neutrons",
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "Gold is thought to come from merging neutron stars.",
+     "stop": "elements:au",
+     "quote": "Merging neutron stars",
+     "sources": [
+      "elements:science",
+      "elements:sdss"
+     ],
+     "label": "model"
+    }
+   ],
+   "held": [
+    "checking",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "quantum:cells",
+   "to": "body:blood",
+   "label": "observed",
+   "text": "About 25 trillion red blood cells: most of the cells in your body.",
+   "claims": [
+    {
+     "says": "About 25 trillion red blood cells: most of the cells in your body.",
+     "stop": "quantum:cells",
+     "quote": "some 25 trillion of them: most of the body's cells",
+     "sources": [
+      "quantum:sender-2016"
+     ],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "checking"
+   ]
+  },
+  {
+   "from": "dimensions:curved",
+   "to": "astronomy:einstein",
+   "label": "model",
+   "text": "Einstein, 1915: mass curves spacetime, and that curve is gravity. Eclipse photographs in 1919 found starlight bent as he predicted.",
+   "claims": [
+    {
+     "says": "Einstein, 1915: mass curves spacetime, and that curve is gravity.",
+     "stop": "dimensions:curved",
+     "quote": "Mass and energy curve spacetime, and that curve is what we feel as gravity (Einstein, 1915).",
+     "sources": [
+      "dimensions:einstein-1915"
+     ],
+     "label": "observed"
+    },
+    {
+     "says": "Eclipse photographs in 1919 found starlight bent as he predicted.",
+     "stop": "astronomy:einstein",
+     "quote": "photographed stars near the Sun and found them displaced, as Einstein had predicted",
+     "sources": [],
+     "label": "model"
+    }
+   ],
+   "held": [
+    "checking",
+    "unsourced"
+   ],
+   "note": "Was labelled Observed; the Astronomy stage is labelled Model."
+  },
+  {
+   "from": "dimensions:curved",
+   "to": "astronomy:blackhole",
+   "label": "observed",
+   "text": "On 14 September 2015 LIGO felt spacetime ripple: two black holes merging about 1.3 billion years ago.",
+   "claims": [
+    {
+     "says": "On 14 September 2015 LIGO felt spacetime ripple: two black holes merging about 1.3 billion years ago.",
+     "stop": "dimensions:curved",
+     "quote": "LIGO first caught such waves on 14 September 2015, from a merger about 1.3 billion years ago.",
+     "sources": [
+      "dimensions:ligo-2016"
+     ],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "checking"
+   ]
+  },
+  {
+   "from": "philosophy:scientific",
+   "to": "dimensions:point",
+   "label": "math",
+   "text": "Descartes' coordinates turned geometry into algebra: a place becomes a list of numbers, and how many numbers you need is the number of dimensions.",
+   "claims": [
+    {
+     "says": "Descartes' coordinates turned geometry into algebra:",
+     "stop": "philosophy:scientific",
+     "quote": "His coordinates turned geometry into algebra.",
+     "sources": [],
+     "label": "record"
+    },
+    {
+     "says": "a place becomes a list of numbers, and how many numbers you need is the number of dimensions.",
+     "stop": "dimensions:point",
+     "quote": "The number of dimensions is how many numbers you need to say where something is.",
+     "sources": [],
+     "label": "math"
+    }
+   ],
+   "held": [
+    "checking",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "philosophy:modern",
+   "to": "dimensions:plane",
+   "label": "record",
+   "text": "Edwin Abbott's Flatland (1884): a Square meets a Sphere, and the fourth dimension enters the popular imagination.",
+   "claims": [
+    {
+     "says": "Edwin Abbott's Flatland (1884): a Square meets a Sphere, and the fourth dimension enters the popular imagination.",
+     "stop": "philosophy:modern",
+     "quote": "Flatland (1884): a Square meets a Sphere, and the fourth dimension enters the popular imagination.",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "checking",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:chip",
+   "to": "quantum:virus",
+   "label": "observed",
+   "text": "A modern chip carries tens of billions of transistors, each far smaller than a virus. A coronavirus is about a tenth of a micrometre wide.",
+   "claims": [
+    {
+     "says": "A modern chip carries tens of billions of transistors, each far smaller than a virus.",
+     "stop": "technology:chip",
+     "quote": "A modern processor carries tens of billions of transistors, each far smaller than a virus.",
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "A coronavirus is about a tenth of a micrometre wide.",
+     "stop": "quantum:virus",
+     "quote": "A coronavirus particle is about a tenth of a micrometre wide",
+     "sources": [
+      "quantum:zhu-2020"
+     ],
+     "label": "observed"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "checking",
+    "unsourced"
+   ]
+  },
+  {
+   "from": "technology:crispr",
+   "to": "quantum:dna",
+   "label": "record",
+   "text": "The order of DNA's bases spells out instructions for building you. Since 2012, Cas9 can be programmed to cut almost any sequence chosen.",
+   "claims": [
+    {
+     "says": "The order of DNA's bases spells out instructions for building you.",
+     "stop": "quantum:dna",
+     "quote": "their order spells out instructions for building you",
+     "sources": [],
+     "label": "observed"
+    },
+    {
+     "says": "Since 2012, Cas9 can be programmed to cut almost any sequence chosen.",
+     "stop": "technology:crispr",
+     "quote": "In 2012 Emmanuelle Charpentier and Jennifer Doudna showed that Cas9 could be programmed with a short guide RNA to cut almost any DNA sequence chosen.",
+     "sources": [],
+     "label": "record"
+    }
+   ],
+   "held": [
+    "upcoming",
+    "checking",
+    "unsourced"
+   ]
+  }
+ ]
 }

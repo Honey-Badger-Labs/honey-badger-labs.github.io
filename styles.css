@@ -224,6 +224,9 @@ footer a:hover { color: var(--navy); }
 #map .terr { font-family: var(--font-display); font-size: 25px; fill: var(--navy); text-anchor: middle; }
 #map .question { font-family: var(--font-type); font-weight: 700; font-size: 11px; fill: var(--brass-ink); text-anchor: middle; }
 #map .uncharted { font-family: var(--font-stamp); font-size: 22px; letter-spacing: .2em; fill: var(--navy); fill-opacity: .28; text-anchor: middle; text-transform: uppercase; }
+#map .uncharted, #map .purpose, #map .next { paint-order: stroke; stroke: var(--cream-light); stroke-width: 5px; stroke-linejoin: round; }
+#map .purpose { font-family: var(--font-type); font-size: 11.5px; fill: var(--navy); fill-opacity: .72; text-anchor: middle; }
+#map .next { font-family: var(--font-type); font-weight: 700; font-size: 11px; fill: var(--brass-ink); text-anchor: middle; }
 #map .lane { font-family: var(--font-type); font-weight: 700; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
 #map .track { stroke-width: 6; stroke-linecap: round; }
 #map .checking { opacity: .38; }
@@ -258,6 +261,12 @@ footer a:hover { color: var(--navy); }
 .panel-sub { margin-top: 1rem; color: var(--teal); }
 .panel-text { margin: .45rem 0 .7rem; max-width: 44rem; }
 .panel-meta { margin: 0 0 .8rem; }
+.unlabelled { font-family: var(--font-type); font-size: .8rem; color: var(--brass-ink); }
+.panel-how { font-size: .85rem; margin: 0 0 .8rem; }
+.panel-sources, .crossings .panel-sources { list-style: none; padding: 0; margin: .3rem 0 0; font-size: .82rem; }
+.panel-sources li { margin: .15rem 0; }
+.panel-sources a { color: var(--teal-deep); }
+.panel-sources .via { color: var(--brass-ink); }
 .panel-ends, .crossings .ends { margin: .45rem 0 0; font-family: var(--font-type); font-weight: 700; font-size: .85rem; }
 .panel-joins { margin: .3rem 0 0; padding-left: 1.1rem; }
 .end { color: var(--teal); }

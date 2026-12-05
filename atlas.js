@@ -8,11 +8,11 @@
   var COL = 200, TOP = 196, BOTTOM = 34, H = 760, W = 1200;
   var INK = {
     unfolding: "#1A5A62", astronomy: "#14213D", quantum: "#7A3E8E", dimensions: "#E4572E",
-    mandelbrot: "#B8336A", elements: "#A88412", body: "#B23A1A", philosophy: "#4F7A3A", tomorrow: "#22201E",
+    mandelbrot: "#B8336A", elements: "#86680A", body: "#B23A1A", philosophy: "#4F7A3A", tomorrow: "#22201E",
     religion: "#8C2B5A", engineering: "#C25A1F", technology: "#2E7D5B"
   };
 
-  var atlas, labels = {}, stops = {}, journeys = {}, crossings = [], selected = null;
+  var atlas, labels = {}, stops = {}, journeys = {}, crossings = [], selected = null, sourcing = {}, cited = {};
   var map = document.getElementById("map"), panel = document.getElementById("panel");
 
   function el(name, attrs, parent) {
@@ -49,18 +49,20 @@
 
   Promise.all([fetch("data/atlas.json"), fetch("data/stops.json")])
     .then(function (r) { return Promise.all([r[0].json(), r[1].json()]); })
-    .then(function (d) { atlas = d[0]; build(d[1].journeys); })
+    .then(function (d) { atlas = d[0]; sourcing = d[1].sourcing || {}; cited = d[1].cited || {}; build(d[1].journeys); })
     .catch(function (e) { console.error("The Atlas could not be loaded", e); });
 
   function build(gathered) {
     atlas.labels.forEach(function (l) { labels[l.id] = l; });
     var cols = {};
-    atlas.territories.forEach(function (t, i) { cols[t.id] = { t: t, i: i, lanes: [] }; });
+    atlas.territories.forEach(function (t, i) { cols[t.id] = { t: t, i: i, lanes: [], next: [] }; });
     atlas.journeys.forEach(function (j) {
       journeys[j.id] = j;
       j.ink = INK[j.id] || "#14213D";
       j.list = j.stops || gathered[j.id] || [];
-      cols[j.territory].lanes.push(j);
+      // An upcoming journey is named in its territory but not drawn: no line, no stops, no links.
+      if (j.status === "upcoming") cols[j.territory].next.push(j.short || j.title);
+      else cols[j.territory].lanes.push(j);
     });
 
     map.setAttribute("viewBox", "0 0 " + W + " " + H);
@@ -77,7 +79,11 @@
       wrap(q, t.question, 26, x0 + COL / 2, 15);
       if (!c.lanes.length) {
         el("text", { x: x0 + COL / 2, y: TOP + 40, "class": "uncharted" }, gCols).textContent = "Uncharted";
-        el("text", { x: x0 + COL / 2, y: TOP + 62, "class": "question" }, gCols).textContent = "for now";
+        if (t.purpose) wrap(el("text", { x: x0 + COL / 2, y: TOP + 70, "class": "purpose" }, gCols), t.purpose, 27, x0 + COL / 2, 16);
+      }
+      if (c.next.length) {
+        var nx = el("text", { x: x0 + COL / 2, y: c.lanes.length ? H - 12 : TOP + 210, "class": "next" }, gCols);
+        nx.textContent = "Next: " + c.next.join(", ");
       }
     });
 
@@ -164,9 +170,11 @@
       panel.appendChild(t);
       var meta = h("p", "panel-meta");
       if (thing.s.when) meta.appendChild(h("span", "when", thing.s.when + " "));
-      var shared = thing.s.label && thing.j.labelMap[thing.s.label];
+      var shared = thing.s.label && thing.j.labelMap && thing.j.labelMap[thing.s.label];
       if (shared) meta.appendChild(chip(shared));
-      if (meta.childNodes.length) panel.appendChild(meta);
+      else meta.appendChild(h("span", "unlabelled", "No evidence label on this stage yet"));
+      panel.appendChild(meta);
+      panel.appendChild(h("p", "panel-how", HOW[sourcing[thing.j.id]] || HOW.none));
       if (live(thing)) {
         var go = h("a", "btn", "Open at this stage");
         go.href = href(thing);
@@ -199,13 +207,42 @@
       var m2 = h("p", "panel-meta");
       m2.appendChild(chip(thing.c.label));
       panel.appendChild(m2);
+      sources(thing.c, panel);
     }
+  }
+
+  var HOW = {
+    stage: "This journey cites its sources stage by stage.",
+    page: "This journey lists its sources on its page, not stage by stage.",
+    none: "This journey does not cite sources yet, so nothing from it is repeated on the map."
+  };
+
+  // The sources behind a crossing: each sentence repeats a stage, and these are the sources those stages cite.
+  function sources(c, parent) {
+    var seen = {}, refs = [];
+    (c.claims || []).forEach(function (cl) { cl.sources.forEach(function (r) { if (!seen[r]) { seen[r] = 1; refs.push(r); } }); });
+    if (!refs.length) return;
+    parent.appendChild(h("p", "panel-sub", "Sources"));
+    var ul = h("ul", "panel-sources");
+    refs.forEach(function (r) {
+      var src = cited[r], li = h("li");
+      if (!src) return;
+      var a = h("a", null, src.title);
+      a.href = src.url;
+      a.rel = "noopener";
+      li.appendChild(a);
+      var j = journeys[r.split(":")[0]];
+      li.appendChild(h("span", "via", (src.publisher ? " · " + src.publisher : "") + " · cited by " + (j ? j.title : "") + (src.scope === "page" ? " on its page" : "")));
+      ul.appendChild(li);
+    });
+    parent.appendChild(ul);
   }
 
   function intro() {
     panel.textContent = "";
     panel.appendChild(h("p", "panel-kicker", "Start anywhere"));
-    panel.appendChild(h("p", "panel-text", atlas.journeys.length + " journeys, " + Object.keys(stops).length + " stages and " + crossings.length + " places where they meet. Ringed dots are where one journey meets another. Faint lines are journeys opening soon."));
+    var drawn = atlas.journeys.filter(function (j) { return j.status !== "upcoming"; }).length;
+    panel.appendChild(h("p", "panel-text", drawn + " journeys, " + Object.keys(stops).length + " stages and " + crossings.length + " places where they meet, each quoting its stages and naming their sources. Ringed dots are where one journey meets another. Faint lines are journeys whose sources are still being checked."));
     var b = h("button", "btn", "Show me one");
     b.type = "button";
     b.addEventListener("click", function () {
@@ -226,6 +263,7 @@
       var p = h("p", null, x.c.text + " ");
       p.appendChild(chip(x.c.label));
       li.appendChild(p);
+      sources(x.c, li);
       ol.appendChild(li);
     });
   }
