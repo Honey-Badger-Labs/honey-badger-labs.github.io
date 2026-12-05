@@ -1,0 +1,18 @@
+name: Test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # The journeys are not checked out here, so the test that compares the gathered files with
+      # them is skipped, and so is the browser test (Playwright is not a dependency). Everything
+      # else, including the provenance of every crossing, runs on the committed data.
+      - run: npm test

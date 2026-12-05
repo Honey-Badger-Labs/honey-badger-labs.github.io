@@ -1,0 +1,11 @@
+{
+ "labels": [{"id": "observed", "name": "Observed", "means": "seen", "rank": 7}],
+ "territories": [{"id": "cosmos", "name": "Cosmos", "question": "Where?"}],
+ "journeys": [
+  {"id": "stars", "repo": "stars", "reader": "atlas-json", "options": {"file": "data/stages.json", "list": "stages"}, "title": "Stars", "short": "Stars", "territory": "cosmos", "url": "https://honey-badger-labs.github.io/stars/", "status": "live", "labelMap": {"observed": "observed"}},
+  {"id": "ages", "repo": "ages", "reader": "ages", "options": {"first": "first"}, "title": "Ages", "short": "Ages", "territory": "cosmos", "url": "https://honey-badger-labs.github.io/ages/", "status": "live", "labelMap": {"seen": "observed"}}
+ ],
+ "crossings": [
+  {"from": "stars:sun", "to": "ages:first", "label": "observed", "text": "The Sun is a star.", "claims": [{"says": "The Sun is a star.", "stop": "stars:sun", "quote": "The Sun is a star", "sources": ["stars:book"], "label": "observed"}]}
+ ]
+}

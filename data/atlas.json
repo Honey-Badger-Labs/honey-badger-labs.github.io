@@ -1,0 +1,458 @@
+{
+ "version": 2,
+ "about": "The Atlas of Everything: the map on the home page of Tomorrow Gazette's Infinite Frontier. Territories, journeys and crossings are written here; each journey's stops, and the words and sources behind them, are gathered from its own repository by tools/gather.mjs. A crossing joins stops in two journeys, and each of its claims quotes one of those stops and names the sources it cites (docs/evidence-standard.md).",
+ "labels": [
+  {
+   "id": "observed",
+   "name": "Observed",
+   "means": "Seen or measured directly, by instruments or experiments.",
+   "rank": 7
+  },
+  {
+   "id": "model",
+   "name": "Model-dependent",
+   "means": "Follows from observations through a well-tested theory or model, with its assumptions.",
+   "rank": 5
+  },
+  {
+   "id": "math",
+   "name": "Mathematics",
+   "means": "True as mathematics, with no claim about our world.",
+   "rank": 6
+  },
+  {
+   "id": "record",
+   "name": "Historical record",
+   "means": "Documented in historical sources: who did what, when.",
+   "rank": 6
+  },
+  {
+   "id": "spec",
+   "name": "Speculative or disputed",
+   "means": "A serious idea that evidence has not settled: an untested theory, or a question scholars still dispute.",
+   "rank": 2
+  },
+  {
+   "id": "philosophy",
+   "name": "Philosophical",
+   "means": "An argument or interpretation that evidence cannot settle, at least not yet.",
+   "rank": 3
+  },
+  {
+   "id": "tradition",
+   "name": "Belief and tradition",
+   "means": "A documented religious, spiritual or cultural view, reported and not endorsed.",
+   "rank": 1
+  },
+  {
+   "id": "art",
+   "name": "Artistic",
+   "means": "A metaphor, a picture to think with, or an invented bridge.",
+   "rank": 0
+  }
+ ],
+ "statuses": [
+  {
+   "id": "upcoming",
+   "means": "Built or being built, not yet on the map: named in its territory, never linked, its crossings held."
+  },
+  {
+   "id": "checking",
+   "means": "On the map, faint and unlinked, while its sources are read; its crossings held."
+  },
+  {
+   "id": "live",
+   "means": "On the map and linked."
+  }
+ ],
+ "territories": [
+  {
+   "id": "cosmos",
+   "name": "Cosmos",
+   "question": "Where did everything come from?"
+  },
+  {
+   "id": "reality",
+   "name": "Reality",
+   "question": "What is reality made of?"
+  },
+  {
+   "id": "life",
+   "name": "Life",
+   "question": "How does matter become alive?"
+  },
+  {
+   "id": "mind",
+   "name": "Mind",
+   "question": "What does it mean to experience existence?"
+  },
+  {
+   "id": "creation",
+   "name": "Creation",
+   "question": "What can intelligence build?",
+   "purpose": "What minds make: tools, machines, cities, art and new minds. Left blank on purpose until a journey here meets the evidence standard."
+  },
+  {
+   "id": "beyond",
+   "name": "Beyond",
+   "question": "What comes next?"
+  }
+ ],
+ "journeys": [
+  {
+   "id": "unfolding",
+   "repo": "the-unfolding",
+   "reader": "atlas-json",
+   "options": {
+    "file": "data/events.json",
+    "list": "events",
+    "hash": "tick"
+   },
+   "title": "The Unfolding",
+   "short": "Unfolding",
+   "territory": "cosmos",
+   "url": "https://honey-badger-labs.github.io/the-unfolding/",
+   "status": "live",
+   "labelMap": {
+    "observed": "observed",
+    "model": "model",
+    "art": "art"
+   }
+  },
+  {
+   "id": "astronomy",
+   "repo": "astronomy",
+   "reader": "ages",
+   "options": {
+    "first": "veil"
+   },
+   "title": "Astronomy Through the Ages",
+   "short": "Astronomy",
+   "territory": "cosmos",
+   "url": "https://honey-badger-labs.github.io/astronomy/",
+   "status": "live",
+   "labelMap": {
+    "observed": "observed",
+    "measured": "observed",
+    "model": "model",
+    "myth": "tradition"
+   }
+  },
+  {
+   "id": "quantum",
+   "repo": "quantum-verse",
+   "reader": "atlas-json",
+   "options": {
+    "file": "data/stages.json",
+    "list": "stages"
+   },
+   "title": "Quantum Verse",
+   "short": "Quantum",
+   "territory": "reality",
+   "url": "https://honey-badger-labs.github.io/quantum-verse/",
+   "status": "checking",
+   "labelMap": {
+    "observed": "observed",
+    "model": "model",
+    "art": "art"
+   }
+  },
+  {
+   "id": "dimensions",
+   "repo": "higher-dimensions",
+   "reader": "atlas-json",
+   "options": {
+    "file": "data/stages.json",
+    "list": "stages"
+   },
+   "title": "Higher Dimensions",
+   "short": "Dimensions",
+   "territory": "reality",
+   "url": "https://honey-badger-labs.github.io/higher-dimensions/",
+   "status": "checking",
+   "labelMap": {
+    "observed": "observed",
+    "math": "math",
+    "spec": "spec",
+    "art": "art"
+   }
+  },
+  {
+   "id": "mandelbrot",
+   "repo": "psychedelic-mandelbrot",
+   "reader": "sets",
+   "title": "Psychedelic Mandelbrot",
+   "short": "Mandelbrot",
+   "territory": "reality",
+   "url": "https://honey-badger-labs.github.io/psychedelic-mandelbrot/",
+   "status": "live",
+   "labelMap": {
+    "math": "math"
+   }
+  },
+  {
+   "id": "elements",
+   "repo": "chemistry",
+   "reader": "elements",
+   "title": "The Elements",
+   "short": "Elements",
+   "territory": "life",
+   "url": "https://honey-badger-labs.github.io/chemistry/",
+   "status": "live",
+   "labelMap": {},
+   "options": {
+    "pick": [
+     "H",
+     "He",
+     "C",
+     "N",
+     "O",
+     "Fe",
+     "Au",
+     "U"
+    ]
+   }
+  },
+  {
+   "id": "body",
+   "repo": "biology",
+   "reader": "organs",
+   "title": "Human Body",
+   "short": "Body",
+   "territory": "life",
+   "url": "https://honey-badger-labs.github.io/biology/",
+   "status": "live",
+   "labelMap": {}
+  },
+  {
+   "id": "philosophy",
+   "repo": "philosophy",
+   "reader": "philosophy",
+   "title": "Philosophy Through the Ages",
+   "short": "Philosophy",
+   "territory": "mind",
+   "url": "https://honey-badger-labs.github.io/philosophy/",
+   "status": "live",
+   "labelMap": {}
+  },
+  {
+   "id": "religion",
+   "repo": "religion",
+   "reader": "ages",
+   "options": {
+    "first": "burial"
+   },
+   "title": "Religion Through the Ages",
+   "short": "Religion",
+   "territory": "mind",
+   "url": "https://honey-badger-labs.github.io/religion/",
+   "status": "upcoming",
+   "labelMap": {
+    "belief": "tradition",
+    "history": "record",
+    "evidence": "observed",
+    "debated": "spec",
+    "counted": "observed"
+   }
+  },
+  {
+   "id": "engineering",
+   "repo": "engineering",
+   "reader": "ages",
+   "options": {
+    "first": "jericho"
+   },
+   "title": "Engineering Through the Ages",
+   "short": "Engineering",
+   "territory": "creation",
+   "url": "https://honey-badger-labs.github.io/engineering/",
+   "status": "upcoming",
+   "labelMap": {
+    "built": "observed",
+    "recorded": "record",
+    "reconstructed": "spec",
+    "legend": "tradition",
+    "measured": "observed"
+   }
+  },
+  {
+   "id": "technology",
+   "repo": "technology",
+   "reader": "ages",
+   "options": {
+    "first": "stone"
+   },
+   "title": "Technology Through the Ages",
+   "short": "Technology",
+   "territory": "creation",
+   "url": "https://honey-badger-labs.github.io/technology/",
+   "status": "upcoming",
+   "labelMap": {
+    "found": "observed",
+    "recorded": "record",
+    "debated": "spec",
+    "measured": "observed",
+    "ai": "record"
+   }
+  },
+  {
+   "id": "tomorrow",
+   "repo": "tomorrow-gazette-archive",
+   "reader": "inline",
+   "title": "Journey Through Tomorrow",
+   "short": "Tomorrow",
+   "territory": "beyond",
+   "url": "https://honey-badger-labs.github.io/tomorrow-gazette-archive/journey/",
+   "status": "live",
+   "gazette": true,
+   "labelMap": {},
+   "stops": [
+    {
+     "id": "journey",
+     "title": "Every checked prediction, in order",
+     "label": null,
+     "hash": ""
+    }
+   ]
+  }
+ ],
+ "crossings": [
+  {
+   "from": "unfolding:primordial-energy",
+   "to": "astronomy:cmb",
+   "label": "model",
+   "text": "At 380,000 years the universe turns transparent.",
+   "claims": [
+    {
+     "says": "At 380,000 years the universe turns transparent.",
+     "stop": "unfolding:primordial-energy",
+     "quote": "At 380,000 years the universe turns transparent.",
+     "sources": [
+      "unfolding:openstax-cmb"
+     ],
+     "label": "model"
+    }
+   ]
+  },
+  {
+   "from": "unfolding:primordial-energy",
+   "to": "elements:h",
+   "label": "model",
+   "text": "Hydrogen was forged in the first minutes after the Big Bang.",
+   "claims": [
+    {
+     "says": "Hydrogen was forged in the first minutes after the Big Bang.",
+     "stop": "elements:h",
+     "quote": "Forged in the first twenty minutes after the Big Bang",
+     "sources": [
+      "elements:science",
+      "elements:sdss"
+     ],
+     "label": "model"
+    }
+   ]
+  },
+  {
+   "from": "unfolding:supermassive-black-hole",
+   "to": "astronomy:blackhole",
+   "label": "observed",
+   "text": "A supermassive black hole shows a ring of light round its shadow. In 2019 the Event Horizon Telescope imaged one, in the galaxy M87.",
+   "claims": [
+    {
+     "says": "A supermassive black hole shows a ring of light round its shadow.",
+     "stop": "unfolding:supermassive-black-hole",
+     "quote": "a ring of light round its shadow",
+     "sources": [
+      "unfolding:physicstoday-sgra",
+      "unfolding:nasa-black-hole-warped"
+     ],
+     "label": "observed"
+    },
+    {
+     "says": "In 2019 the Event Horizon Telescope imaged one, in the galaxy M87.",
+     "stop": "astronomy:blackhole",
+     "quote": "In 2019 the Event Horizon Telescope",
+     "sources": [
+      "unfolding:physicstoday-sgra"
+     ],
+     "label": "observed"
+    }
+   ]
+  },
+  {
+   "from": "unfolding:star-ignites",
+   "to": "astronomy:exoplanet",
+   "label": "model",
+   "text": "A new star lights its disc of dust, which settles into rings and gaps like those ALMA imaged around HL Tauri. The gaps are likely carved by forming planets.",
+   "claims": [
+    {
+     "says": "A new star lights its disc of dust, which settles into rings and gaps like those ALMA imaged around HL Tauri.",
+     "stop": "unfolding:star-ignites",
+     "quote": "rings and gaps like those ALMA imaged around the young star HL Tauri",
+     "sources": [
+      "unfolding:eso-hl-tau"
+     ],
+     "label": "observed"
+    },
+    {
+     "says": "The gaps are likely carved by forming planets.",
+     "stop": "unfolding:star-ignites",
+     "quote": "likely carved by forming planets",
+     "sources": [
+      "unfolding:eso-hl-tau"
+     ],
+     "label": "model",
+     "why": "An inference the source reports, not something seen; weaker than the stage's own label."
+    }
+   ]
+  },
+  {
+   "from": "unfolding:red-giant",
+   "to": "elements:c",
+   "label": "model",
+   "text": "Our Sun will swell into a red giant. Ageing red giants are one of carbon's two forges; exploding massive stars are the other.",
+   "claims": [
+    {
+     "says": "Our Sun will swell into a red giant.",
+     "stop": "unfolding:red-giant",
+     "quote": "Our Sun will swell into a red giant",
+     "sources": [
+      "unfolding:space-sun",
+      "unfolding:eso-pi1-gruis"
+     ],
+     "label": "model"
+    },
+    {
+     "says": "Ageing red giants are one of carbon's two forges;",
+     "stop": "elements:c",
+     "quote": [
+      "Dying low-mass stars",
+      "Built slowly inside ageing red giants"
+     ],
+     "sources": [
+      "elements:science",
+      "elements:sdss"
+     ],
+     "label": "model"
+    },
+    {
+     "says": "exploding massive stars are the other.",
+     "stop": "elements:c",
+     "quote": "Exploding massive stars",
+     "sources": [
+      "elements:science",
+      "elements:sdss"
+     ],
+     "label": "model"
+    }
+   ]
+  },
+  {
+   "from": "philosophy:network",
+   "to": "tomorrow:journey",
+   "label": null,
+   "text": "Where history reaches today, the Gazette takes over: what was predicted, and what actually happened.",
+   "claims": []
+  }
+ ]
+}

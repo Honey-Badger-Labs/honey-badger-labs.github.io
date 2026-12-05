@@ -1,0 +1,4 @@
+{"stages": [
+ {"id": "sun", "title": "The Sun", "label": "observed", "note": "The Sun is a star, one of billions.", "sources": ["book"]},
+ {"id": "moon", "title": "The Moon", "label": "observed", "note": "The Moon has no light of its own.", "sources": []}
+]}
