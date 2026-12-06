@@ -11,8 +11,12 @@ will live at:
 The live cards include the show archive, Journey Through Tomorrow, The
 Unfolding, four STEM atlases (Astronomy Through the Ages, The Elements,
 Philosophy Through the Ages, and Human Body), MelodyFlow, Refrain, and
-two visual pieces. Quantum Verse and Higher Dimensions are not listed
+two visual pieces, and Life Guru. Quantum Verse and Higher Dimensions are not listed
 here yet.
 
 Nothing here holds secrets or credentials; every live link points at an
 already-public project site.
+
+## Licence
+
+The code is free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE); commercial use needs a licence from the copyright holder (open an issue to ask). Everything else (text, data, documentation, images and the name) is all rights reserved. [LICENSE-CONTENT.md](LICENSE-CONTENT.md) says exactly which files are which.
