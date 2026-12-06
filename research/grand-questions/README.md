@@ -1,11 +1,19 @@
 # The Grand Questions
 ## An Atlas of Humanity's Most Important Unsolved Problems
 
-**Status:** Research proposal / v0.1  
+**Status:** Research proposal / v0.2 (revised after review)  
 **Prepared:** 6 December 2026  
 **Owner:** Tomorrow Gazette editorial and research team  
 **Review requested from:** Claude, Grok, ChatGPT  
 **Decision state:** Proposed — not yet approved as an editorial roadmap
+
+### Decisions and holds (Jakes, 6 December 2026)
+
+- **D1, tiers not ranks:** any public or Atlas version presents the four tiers as bands only. It does not show ranks 1–40.
+- **D2, revise first:** this revision marks the evidence labels as unfilled, replaces the 12-month sequence with the 20-question Atlas pilot (§9) and states the holds below.
+- **D3, Tomorrow Gazette's position is unchanged:** Tomorrow Gazette stays a comedy fact-check, and the Atlas is a separate research index. Tomorrow Gazette should draw stories from the shelf and the Atlas wherever possible.
+- **Hold, Quantum Verse and Higher Dimensions:** on hold until Grok has read the 54 Quantum Verse and Higher Dimensions sources. Until then: no shelf cards, films or public claims for them, including Atlas crossings.
+- **Hold, Tomorrow Gazette repositioning:** any repositioning of Tomorrow Gazette is not approved.
 
 ---
 
@@ -20,13 +28,13 @@ The index should help Tomorrow Gazette and its companion projects distinguish be
 - fundamental scientific mysteries that could change our understanding of reality;
 - philosophical and civilisational questions that shape how humanity chooses its future.
 
-This is not a claim that the listed questions are equally tractable, equally urgent, or all scientifically resolvable. The ranking is an initial editorial hypothesis designed to provoke expert review.
+This is not a claim that the listed questions are equally tractable, equally urgent, or all scientifically resolvable. The tiers are an initial editorial hypothesis designed to provoke expert review.
 
 **Core editorial promise:** Help people understand which questions matter, what we genuinely know, what remains uncertain, what evidence would change our minds, and why the answers matter.
 
-## 2. How to interpret the ranking
+## 2. How to read the tiers
 
-The initial ordering is a qualitative synthesis of five dimensions:
+The tiers are a qualitative synthesis of five dimensions:
 
 1. **Human impact:** Potential scale of benefit if the problem is solved.
 2. **Risk reduction:** Potential to prevent death, suffering, systemic failure or irreversible harm.
@@ -36,13 +44,17 @@ The initial ordering is a qualitative synthesis of five dimensions:
 
 These dimensions should eventually be scored separately. Do not collapse them into a single apparently objective number until the scoring method has been tested.
 
-A high rank does not mean a problem is easy to solve. A low rank does not mean it is unimportant.
+A higher tier does not mean a problem is easy to solve. A lower tier does not mean it is unimportant.
 
-## 3. Initial global priority ranking
+## 3. Initial questions, in four tiers
+
+The tiers are bands, not a ranking (D1). The numbers are reference IDs for reviews and records. Order within a tier is not a priority.
+
+**Evidence labels (§6): not yet filled for any of the 40 questions.** Each question gets its labels in its own research record, before it appears on the Atlas.
 
 ### Tier 1 — Civilisation survival and catastrophic risk
 
-| Rank | Unsolved problem | Central question |
+| ID | Unsolved problem | Central question |
 |---:|---|---|
 | 1 | Advanced AI alignment and control | How can increasingly capable AI systems remain aligned with human interests, corrigible and accountable? |
 | 2 | Nuclear conflict prevention | How can humanity reduce the risk of nuclear escalation and catastrophic conflict? |
@@ -55,7 +67,7 @@ A high rank does not mean a problem is easy to solve. A low rank does not mean i
 
 ### Tier 2 — Human prosperity and quality of life
 
-| Rank | Unsolved problem | Central question |
+| ID | Unsolved problem | Central question |
 |---:|---|---|
 | 9 | Abundant clean energy | Can clean energy become reliable, affordable and abundant at global scale? |
 | 10 | Long-duration energy storage and transmission | How can energy be stored and moved economically across time and distance? |
@@ -70,7 +82,7 @@ A high rank does not mean a problem is easy to solve. A low rank does not mean i
 
 ### Tier 3 — Fundamental mysteries of reality and existence
 
-| Rank | Mystery | Central question |
+| ID | Mystery | Central question |
 |---:|---|---|
 | 19 | Quantum gravity | How can quantum theory and general relativity be reconciled? |
 | 20 | Dark matter | What explains the gravitational evidence attributed to dark matter? |
@@ -87,7 +99,7 @@ A high rank does not mean a problem is easy to solve. A low rank does not mean i
 
 ### Tier 4 — Intelligence, civilisation and human existence
 
-| Rank | Question | Central question |
+| ID | Question | Central question |
 |---:|---|---|
 | 31 | Free will | What does human agency mean in a universe governed by physical processes? |
 | 32 | Nature of intelligence | What are the general principles of intelligence across biological and artificial systems? |
@@ -130,15 +142,17 @@ This is a tractable applied research programme. It should be tested through meas
 
 ## 5. Initial Tomorrow Gazette editorial slate
 
-These are proposed story candidates, not approved production commitments.
+These are proposed story candidates, not approved production commitments. Tomorrow Gazette stays a comedy fact-check (D3). It may draw stories from the Atlas, but this slate does not change the show's position.
+
+Items 1 and 5 are **on hold** with Quantum Verse and Higher Dimensions (see the holds at the top).
 
 | Priority | Working title | Core investigation | Possible format |
 |---:|---|---|---|
-| 1 | Quantum Reality: What Is Actually Happening? | Superposition, entanglement, measurement and competing interpretations. | Quantum Verse feature / interactive explainer |
+| 1 | **On hold (Quantum Verse).** Quantum Reality: What Is Actually Happening? | Superposition, entanglement, measurement and competing interpretations. | Quantum Verse feature / interactive explainer |
 | 2 | Who Controls the Future of AI? | Alignment, autonomy, concentration of power, verification and governance. | Gazette investigation / agent debate |
 | 3 | The Consciousness Mystery | Neuroscience, philosophy of mind and theories of consciousness. | Infinite Frontier feature |
 | 4 | How Did Life Begin? | Prebiotic chemistry, protocells and competing origin-of-life hypotheses. | Cinematic science journey |
-| 5 | Are There Dimensions Beyond Our Perception? | Extra dimensions in physics, geometry and the distinction between mathematics and evidence. | Higher Dimensions experience |
+| 5 | **On hold (Higher Dimensions).** Are There Dimensions Beyond Our Perception? | Extra dimensions in physics, geometry and the distinction between mathematics and evidence. | Higher Dimensions experience |
 | 6 | Where Is Everybody? | The Fermi paradox, exoplanets, technosignatures and selection effects. | Cosmic mystery / interactive simulator |
 | 7 | Can Humanity Build a Sustainable Civilisation? | Energy, materials, biodiversity, circularity and prosperity. | SustainNet crossover |
 | 8 | Is Time Travel Possible? | Relativity, causal structure, wormholes and physical constraints. | Time and spacetime feature |
@@ -216,7 +230,7 @@ Suggested additional metadata:
 - affected populations;
 - dependencies on other problems;
 - research funding and capability gaps;
-- confidence in the ranking.
+- confidence in the tier placement.
 
 ## 8. Research-to-production operating model
 
@@ -240,24 +254,19 @@ These are suggested collaboration roles, not assumptions about existing tool cap
 
 No agent should be treated as an authoritative source. All material factual claims require traceable evidence.
 
-## 9. Proposed 12-month sequence
+## 9. January 2027 pilot: 20 questions on the Atlas
 
-This is a planning hypothesis, not a committed release schedule.
+This replaces the earlier 12-month sequence. The pilot is a research-index pilot, not a production commitment.
 
-1. **Quantum reality:** Establish the scientific and production quality bar.
-2. **AI and humanity:** Investigate alignment, autonomy, intelligence and human control.
-3. **Origin of life:** Explain the transition from chemistry to biology.
-4. **Consciousness and reality:** Bring neuroscience, physics and philosophy together while preserving disciplinary distinctions.
-5. **Sustainable civilisation:** Explore energy, resource constraints, circularity and prosperity.
-6. **Higher dimensions:** Build on the scientific foundations established in the physics work.
-
-Limit active feature production to a small number at a time. Maintain a larger research backlog without converting every interesting question into a delivery commitment.
+- **Start:** Monday 4 January 2027. Nothing is built before then. A kickoff proposal is written first and needs Jakes's sign-off.
+- **Scope:** 20 questions on the Atlas. Each has a filled research record (§6), its evidence labels and primary sources.
+- **Not in the pilot:** a 1–40 ranking, any Quantum Verse or Higher Dimensions public claims or crossings, any Tomorrow Gazette repositioning, and any 12-month production commitment.
 
 ## 10. Risks and editorial safeguards
 
 - **False equivalence:** Do not present fringe claims as equal to well-supported scientific explanations.
 - **Overclaiming:** Distinguish evidence, inference, interpretation and speculation.
-- **Ranking bias:** Make the ranking criteria visible and invite challenge.
+- **Ranking bias:** Make the tier criteria visible and invite challenge.
 - **Recency bias:** A fashionable topic is not necessarily more important.
 - **Western/institutional bias:** Include credible research and lived impacts from the Global South and other underrepresented regions.
 - **Disciplinary silos:** Invite cross-disciplinary review without blurring standards of evidence.
@@ -267,7 +276,7 @@ Limit active feature production to a small number at a time. Maintain a larger r
 
 ## 11. Initial source and reference organisations
 
-These are starting points for research, not citations for every ranking above. Each question needs its own primary-source bibliography.
+These are starting points for research, not citations for the tiers above. Each question needs its own primary-source bibliography.
 
 - [IPCC — Assessment Reports](https://www.ipcc.ch/assessment-report/ar6/)
 - [World Health Organization — Antimicrobial Resistance](https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance)
